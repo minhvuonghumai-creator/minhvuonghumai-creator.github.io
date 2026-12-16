@@ -1,6 +1,7 @@
-Fonts bundled in Doorstep Cat: Lora (serif) and Inter (UI). Both: SIL Open Font License 1.1.
+Fonts bundled in Doorstep Cat: Lora (serif), Inter (UI) and Noto Emoji (emoji fallback). All: SIL Open Font License 1.1.
 
 Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+Copyright 2013, 2022 Google Inc. (Noto Emoji, https://github.com/google/fonts/tree/main/ofl/notoemoji), no Reserved Font Name.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
